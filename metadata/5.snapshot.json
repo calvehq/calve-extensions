@@ -1,0 +1,22 @@
+{
+  "signatures": [
+    {
+      "keyid": "2b64c8d3572234e9f91fdf6114dfa400636c6561e6a0fb005800cc9525a3a15d",
+      "sig": "75e579c2ead288bcaf11a3c70e0a2cdaace1deea7e04cb99cc9ff932331150a67fbd55e15a818d188dedbcf4b9b6677f3e33cfbedf7d100c304ecd1fa1806b0b"
+    }
+  ],
+  "signed": {
+    "_type": "snapshot",
+    "expires": "2026-12-26T14:00:14Z",
+    "meta": {
+      "calve.json": {
+        "version": 1
+      },
+      "targets.json": {
+        "version": 1
+      }
+    },
+    "spec_version": "1.0.31",
+    "version": 5
+  }
+}
