@@ -2,12 +2,12 @@
   "signatures": [
     {
       "keyid": "2b64c8d3572234e9f91fdf6114dfa400636c6561e6a0fb005800cc9525a3a15d",
-      "sig": "75e579c2ead288bcaf11a3c70e0a2cdaace1deea7e04cb99cc9ff932331150a67fbd55e15a818d188dedbcf4b9b6677f3e33cfbedf7d100c304ecd1fa1806b0b"
+      "sig": "55fddcba853f3931a1a5b7b055d3df01ee513b749c97e79416db070b9275980ee2a7d750b24dd30fedfcaa5e9db5793d101cc485139b551e7e1272e6683e9605"
     }
   ],
   "signed": {
     "_type": "snapshot",
-    "expires": "2026-12-26T14:00:14Z",
+    "expires": "2026-12-30T15:39:45Z",
     "meta": {
       "calve.json": {
         "version": 1
@@ -17,6 +17,6 @@
       }
     },
     "spec_version": "1.0.31",
-    "version": 5
+    "version": 6
   }
 }
